@@ -1,2 +1,2 @@
-Telethon==1.45.0
+Telethon==1.46.0
 mutagen==1.48.1
